@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589503231685",
+    "project_id": "w4-12-thitivat",
+    "storage_bucket": "w4-12-thitivat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589503231685:android:dcad7a8146ed94c37162ac",
+        "android_client_info": {
+          "package_name": "com.example.w4_12_thitivat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVad4EYNo1Ucelono5OOu7bxz0FJE1xsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
